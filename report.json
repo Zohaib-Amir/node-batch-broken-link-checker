@@ -1,0 +1,154 @@
+{
+  "root": "sample-site",
+  "externalChecks": "simulated (sample-data/simulated-external-status.json)",
+  "okStatusRange": [
+    200,
+    207
+  ],
+  "excludePatterns": [],
+  "summary": {
+    "pagesScanned": 4,
+    "linksFound": 27,
+    "linksSkipped": 2,
+    "linksExcluded": 0,
+    "uniqueTargetsChecked": 16,
+    "brokenLinks": 9,
+    "uniqueBrokenTargets": 7,
+    "brokenByType": {
+      "internal": 5,
+      "external": 4
+    },
+    "brokenByStatus": {
+      "404": 7,
+      "410": 1,
+      "500": 1
+    }
+  },
+  "pages": [
+    {
+      "path": "about.html",
+      "title": "About",
+      "links": 6,
+      "broken": 3
+    },
+    {
+      "path": "blog/index.html",
+      "title": "Blog",
+      "links": 5,
+      "broken": 1
+    },
+    {
+      "path": "blog/post-1.html",
+      "title": "First post",
+      "links": 8,
+      "broken": 4
+    },
+    {
+      "path": "index.html",
+      "title": "Sample Site - Home",
+      "links": 8,
+      "broken": 1
+    }
+  ],
+  "brokenLinks": [
+    {
+      "page": "about.html",
+      "pageTitle": "About",
+      "line": 11,
+      "element": "a[href]",
+      "href": "team.html",
+      "type": "internal",
+      "target": "team.html",
+      "statusCode": 404,
+      "statusMessage": "Not Found"
+    },
+    {
+      "page": "about.html",
+      "pageTitle": "About",
+      "line": 12,
+      "element": "img[src]",
+      "href": "img/team-photo.jpg",
+      "type": "internal",
+      "target": "img/team-photo.jpg",
+      "statusCode": 404,
+      "statusMessage": "Not Found"
+    },
+    {
+      "page": "about.html",
+      "pageTitle": "About",
+      "line": 14,
+      "element": "a[href]",
+      "href": "https://example.org/partners",
+      "type": "external",
+      "target": "https://example.org/partners",
+      "statusCode": 404,
+      "statusMessage": "Not Found"
+    },
+    {
+      "page": "blog/index.html",
+      "pageTitle": "Blog",
+      "line": 12,
+      "element": "a[href]",
+      "href": "post-2.html",
+      "type": "internal",
+      "target": "blog/post-2.html",
+      "statusCode": 404,
+      "statusMessage": "Not Found"
+    },
+    {
+      "page": "blog/post-1.html",
+      "pageTitle": "First post",
+      "line": 17,
+      "element": "a[href]",
+      "href": "https://example.com/docs/v1/",
+      "type": "external",
+      "target": "https://example.com/docs/v1/",
+      "statusCode": 410,
+      "statusMessage": "Gone"
+    },
+    {
+      "page": "blog/post-1.html",
+      "pageTitle": "First post",
+      "line": 18,
+      "element": "a[href]",
+      "href": "https://example.org/partners",
+      "type": "external",
+      "target": "https://example.org/partners",
+      "statusCode": 404,
+      "statusMessage": "Not Found"
+    },
+    {
+      "page": "blog/post-1.html",
+      "pageTitle": "First post",
+      "line": 19,
+      "element": "a[href]",
+      "href": "https://example.org/api/status",
+      "type": "external",
+      "target": "https://example.org/api/status",
+      "statusCode": 500,
+      "statusMessage": "Internal Server Error"
+    },
+    {
+      "page": "blog/post-1.html",
+      "pageTitle": "First post",
+      "line": 21,
+      "element": "a[href]",
+      "href": "post-2.html",
+      "type": "internal",
+      "target": "blog/post-2.html",
+      "statusCode": 404,
+      "statusMessage": "Not Found"
+    },
+    {
+      "page": "index.html",
+      "pageTitle": "Sample Site - Home",
+      "line": 14,
+      "element": "a[href]",
+      "href": "contact.html",
+      "type": "internal",
+      "target": "contact.html",
+      "statusCode": 404,
+      "statusMessage": "Not Found"
+    }
+  ]
+}

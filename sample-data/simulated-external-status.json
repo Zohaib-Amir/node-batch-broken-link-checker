@@ -1,0 +1,11 @@
+{
+  "note": "SIMULATED DATA. These statuses are made up so the sample scan runs offline. They are not real responses from these hosts.",
+  "statuses": {
+    "https://example.com/": 200,
+    "https://example.net/": 200,
+    "https://example.net/widget.js": 200,
+    "https://example.com/docs/v1/": 410,
+    "https://example.org/partners": 404,
+    "https://example.org/api/status": 500
+  }
+}
